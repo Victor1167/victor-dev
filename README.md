@@ -10,4 +10,4 @@ Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM). Me interes
 
 ## Mi portfolio
 
-👉 [Visita mi portfolio](https://github.com/Victor1167/victor-dev/portafolio)
+👉 [Visita mi portfolio](https://victor1167.github.io/portfolio/)
